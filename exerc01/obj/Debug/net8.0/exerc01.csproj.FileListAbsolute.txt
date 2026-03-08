@@ -1,0 +1,14 @@
+D:\IED-001\noite\exerc01\bin\Debug\net8.0\exerc01.exe
+D:\IED-001\noite\exerc01\bin\Debug\net8.0\exerc01.deps.json
+D:\IED-001\noite\exerc01\bin\Debug\net8.0\exerc01.runtimeconfig.json
+D:\IED-001\noite\exerc01\bin\Debug\net8.0\exerc01.dll
+D:\IED-001\noite\exerc01\bin\Debug\net8.0\exerc01.pdb
+D:\IED-001\noite\exerc01\obj\Debug\net8.0\exerc01.GeneratedMSBuildEditorConfig.editorconfig
+D:\IED-001\noite\exerc01\obj\Debug\net8.0\exerc01.AssemblyInfoInputs.cache
+D:\IED-001\noite\exerc01\obj\Debug\net8.0\exerc01.AssemblyInfo.cs
+D:\IED-001\noite\exerc01\obj\Debug\net8.0\exerc01.csproj.CoreCompileInputs.cache
+D:\IED-001\noite\exerc01\obj\Debug\net8.0\exerc01.dll
+D:\IED-001\noite\exerc01\obj\Debug\net8.0\refint\exerc01.dll
+D:\IED-001\noite\exerc01\obj\Debug\net8.0\exerc01.pdb
+D:\IED-001\noite\exerc01\obj\Debug\net8.0\exerc01.genruntimeconfig.cache
+D:\IED-001\noite\exerc01\obj\Debug\net8.0\ref\exerc01.dll
