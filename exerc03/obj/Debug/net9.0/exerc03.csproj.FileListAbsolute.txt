@@ -1,0 +1,15 @@
+C:\Users\xguil\Documents\EstruturaDados\exerc03\bin\Debug\net9.0\exerc03.exe
+C:\Users\xguil\Documents\EstruturaDados\exerc03\bin\Debug\net9.0\exerc03.deps.json
+C:\Users\xguil\Documents\EstruturaDados\exerc03\bin\Debug\net9.0\exerc03.runtimeconfig.json
+C:\Users\xguil\Documents\EstruturaDados\exerc03\bin\Debug\net9.0\exerc03.dll
+C:\Users\xguil\Documents\EstruturaDados\exerc03\bin\Debug\net9.0\exerc03.pdb
+C:\Users\xguil\Documents\EstruturaDados\exerc03\obj\Debug\net9.0\exerc03.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\xguil\Documents\EstruturaDados\exerc03\obj\Debug\net9.0\exerc03.AssemblyInfoInputs.cache
+C:\Users\xguil\Documents\EstruturaDados\exerc03\obj\Debug\net9.0\exerc03.AssemblyInfo.cs
+C:\Users\xguil\Documents\EstruturaDados\exerc03\obj\Debug\net9.0\exerc03.csproj.CoreCompileInputs.cache
+C:\Users\xguil\Documents\EstruturaDados\exerc03\obj\Debug\net9.0\exerc03.sourcelink.json
+C:\Users\xguil\Documents\EstruturaDados\exerc03\obj\Debug\net9.0\exerc03.dll
+C:\Users\xguil\Documents\EstruturaDados\exerc03\obj\Debug\net9.0\refint\exerc03.dll
+C:\Users\xguil\Documents\EstruturaDados\exerc03\obj\Debug\net9.0\exerc03.pdb
+C:\Users\xguil\Documents\EstruturaDados\exerc03\obj\Debug\net9.0\exerc03.genruntimeconfig.cache
+C:\Users\xguil\Documents\EstruturaDados\exerc03\obj\Debug\net9.0\ref\exerc03.dll
